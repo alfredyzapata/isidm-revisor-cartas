@@ -1,0 +1,15 @@
+{
+  "name": "isidm-revisor-cartas",
+  "description": "Revisor académico de Cartas Descriptivas para los programas de posgrado del ISIDM (MCE y DIE). Evalúa cumplimiento normativo DGESuM Agosto 2024, coherencia pedagógica y calidad académica. Emite dictamen formal con 75 criterios de evaluación.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ISIDM — Instituto Superior de Investigación y Docencia para el Magisterio",
+    "institution": "Secretaría de Educación Jalisco (SEJ)",
+    "contact": "Dirección de Posgrados en Educación"
+  },
+  "keywords": [
+    "educacion", "posgrado", "carta-descriptiva", "ISIDM", "MCE", "DIE",
+    "DGESuM", "revision-academica", "jalisco", "magisterio"
+  ],
+  "license": "MIT"
+}
